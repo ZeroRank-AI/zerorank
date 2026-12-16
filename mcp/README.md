@@ -1,4 +1,6 @@
 # ZeroRank MCP for AI visibility tracking
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zerorank-ai-zerorank-9867b00b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zerorank-ai-zerorank-9867b00b)
+
 
 For current connection instructions, start here. [Official ZeroRank MCP setup guide](https://docs.zerorank.ai/integrations/mcp-server) · [ZeroRank documentation index for agents](https://docs.zerorank.ai/llms.txt)
 
